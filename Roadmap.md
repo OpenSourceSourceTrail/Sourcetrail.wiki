@@ -1,17 +1,17 @@
 ### Sourcetrail Project Roadmap
 
-#### **1. Improve Code Quality**
+#### **1. Improve Code Quality** `wip`
    - **Objective**: Achieve zero warnings, increase code coverage to 80%, and ensure compliance with static analysis tools.
    - **Tasks**:
      - **Zero Warnings**: Refactor the codebase to eliminate compiler warnings in all supported platforms.
      - **Code Coverage**: Increase unit test coverage to 80%, focusing on core logic and high-risk areas. Use tools like gcovr for coverage reports.
-     - **Static Analysis**: Ensure no issues are found with `clang-tidy`, `cppcheck`, and PVS-Studio by running them regularly in the CI pipeline.
+     - **Static Analysis**: Ensure no issues are found with `clang-tidy`, `cppcheck`, and PVS-Studio by running them regularly in the CI pipeline. `done`
      - **GUI Tests**: Implement automated GUI tests to ensure the stability of the user interface (using tools like Squish or Qt’s testing framework).
      - **Milestones**:
        - Zero critical warnings and 60% code coverage.
        - Zero warnings, 80% code coverage, and compliance with `clang-tidy`, `cppcheck`, and PVS-Studio.
 
-#### **2. Migrate to C++17**
+#### **2. Migrate to C++17** `done`
    - **Objective**: Upgrade the codebase to C++17 for better language features and modern code practices.
    - **Tasks**:
      - Refactor existing code to leverage C++17 features such as `std::optional`, structured bindings, and `if constexpr`.
@@ -31,7 +31,7 @@
        - Initial separation of GUI and logic.
        - ### Full three-tier architecture implementation.
 
-#### **4. Modern CMake 3.28 Support and Conan 2 Integration**
+#### **4. Modern CMake 3.28 Support and Conan 2 Integration**  `done`
    - **Objective**: Modernize the build system to fully support CMake 3.28 and integrate Conan 2 for dependency management.
    - **Tasks**:
      - Refactor the CMake setup to use modern CMake practices (target-based dependencies, imported targets, etc.).
@@ -48,10 +48,10 @@
      - Replace **TinyXML** with a more modern XML/JSON parsing library (e.g., nlohmann/json for JSON).
      - Replace **SQLite3** with a modern, well-supported alternative if needed or wrap it behind an abstraction layer.
      - **Milestones**:
-       - Complete replacement of Catch2.
+       - Complete replacement of Catch2. `done`
        - Transition from TinyXML and SQLite3.
 
-#### **6. Migrate to Clang 15**
+#### **6. Migrate to Clang 15** `done`
    - **Objective**: Migrate the project to fully utilize the features and optimizations provided by Clang 15.
    - **Tasks**:
      - Ensure full compatibility of the codebase with Clang 15.
@@ -61,7 +61,7 @@
        - Initial tests with Clang 15.
        - Full migration to Clang 15.
 
-#### **7. Migrate to Qt 5.15**
+#### **7. Migrate to Qt 5.15** `done`
    - **Objective**: Upgrade the GUI framework from an older Qt version to Qt 5.15 to leverage modern features and long-term support.
    - **Tasks**:
      - Refactor the GUI code to ensure compatibility with Qt 5.15.
@@ -71,7 +71,7 @@
        - Initial migration and testing.
        - Full migration to Qt 5.15.
 
-#### **8. Add Docker Image for Development (Ubuntu 20.04)**
+#### **8. Add Docker Image for Development (Ubuntu 20.04)** `done`
    - **Objective**: Provide a Docker image based on Ubuntu 20.04 for simplified development setup and CI consistency.
    - **Tasks**:
      - Create a Dockerfile that includes all necessary dependencies (Clang 15, Qt 5.15, CMake, Conan 2, etc.).
@@ -81,12 +81,12 @@
        - Dockerfile creation and initial testing.
        - Docker image integration in CI.
 
-#### **9. Migrate to GitHub Actions**
+#### **9. Migrate to GitHub Actions** `wip`
    - **Objective**: Move the CI/CD pipeline to GitHub Actions for better integration, scalability, and community contributions.
    - **Tasks**:
      - Set up GitHub Actions for running unit tests, GUI tests, and static analysis (clang-tidy, cppcheck, PVS-Studio).
-     - Add caching mechanisms for dependencies like Conan to speed up builds.
-     - Implement multi-platform testing (Windows, Linux, macOS) using matrix builds.
+     - Add caching mechanisms for dependencies like Conan to speed up builds. `done`
+     - Implement multi-platform testing (Windows, Linux, macOS) using matrix builds. `missing macOS only`
      - **Milestones**:
        - Initial setup and migration.
        - Full transition from the existing CI system to GitHub Actions.
