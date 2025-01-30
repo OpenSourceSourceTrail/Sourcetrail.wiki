@@ -1,13 +1,13 @@
 # Sourcetrail Project Roadmap
 
-## 1. Improve Code Quality** `wip`
+## 1. Improve Code Quality `wip`
 
 - Objective: Achieve zero warnings, increase code coverage to 80%, and ensure compliance with static analysis tools.
 - Tasks:
-  - **Zero Warnings**: Refactor the codebase to eliminate compiler warnings in all supported platforms.
-  - **Code Coverage**: Increase unit test coverage to 80%, focusing on core logic and high-risk areas. Use tools like gcovr for coverage reports.
-  - **Static Analysis**: Ensure no issues are found with `clang-tidy`, `cppcheck`, and PVS-Studio by running them regularly in the CI pipeline. `done`
-  - **GUI Tests**: Implement automated GUI tests to ensure the stability of the user interface (using tools like Squish or Qt’s testing framework).
+  - Zero Warnings: Refactor the codebase to eliminate compiler warnings in all supported platforms.
+  - Code Coverage: Increase unit test coverage to 80%, focusing on core logic and high-risk areas. Use tools like gcovr for coverage reports.
+  - Static Analysis: Ensure no issues are found with `clang-tidy`, `cppcheck`, and PVS-Studio by running them regularly in the CI pipeline. `done`
+  - GUI Tests: Implement automated GUI tests to ensure the stability of the user interface (using tools like Squish or Qt’s testing framework).
   - Milestones:
     - Zero critical warnings and 60% code coverage.
     - Zero warnings, 80% code coverage, and compliance with `clang-tidy`, `cppcheck`, and PVS-Studio.
@@ -47,15 +47,15 @@
 
 ## 5. Remove Catch2, TinyXML, and SQLite3
 
-- Objective: Replace Catch2, TinyXML, and SQLite3 with modern alternatives to reduce dependencies and improve code maintainability.
+- Objective: Replace `Catch2`, `TinyXML`, and `SQLite3` with modern alternatives to reduce dependencies and improve code maintainability.
 - Tasks:
-  - Replace **Catch2** with another unit testing framework like GoogleTest.
-  - Replace **TinyXML** with a more modern XML/JSON parsing library (e.g., nlohmann/json for JSON).
-  - Replace **SQLite3** with a modern, well-supported alternative if needed or wrap it behind an abstraction layer.
+  - Replace `Catch2` with another unit testing framework like GoogleTest.
+  - Replace `TinyXML` with a more modern XML/JSON parsing library (e.g., nlohmann/json for JSON).
+  - Replace `SQLite3` with a modern, well-supported alternative if needed or wrap it behind an abstraction layer.
   - Milestones:
-    - Complete replacement of Catch2. `done`
-    - Complete replacement of TinyXML. `done`
-    - Complete replacement of SQLite3. `wip`
+    - Complete replacement of `Catch2`. `done`
+    - Complete replacement of `TinyXML`. `done`
+    - Complete replacement of `SQLite3`. `wip`
 
 ## 6. Migrate to Clang 15 `done`
 
